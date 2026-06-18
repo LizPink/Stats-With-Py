@@ -295,48 +295,12 @@ notebooks/09_ab_test_case.ipynb
 
 ## 7. 项目当前进度
 
-当前阶段：
+| Stage | Topic                           | Status      | Output                                 |
+| ----- | ------------------------------- | ----------- | -------------------------------------- |
+| 01    | Project Setup & README          | Completed   | README.md, pyproject.toml              |
+| 02    | Probability Distribution Basics | In Progress | notebooks/01_distribution_basics.ipynb |
 
-```text
-阶段 1：项目初始化与 scipy.stats 总览
-```
 
-已完成内容：
-
-- 明确项目目标；
-- 设计项目结构；
-- 确定 notebook 学习路线；
-- 确定核心技术栈；
-- 编写 README 初版。
-
-下一阶段：
-
-```text
-阶段 2：概率分布对象
-```
-
-下一阶段将重点学习：
-
-- `stats.norm`
-- `stats.t`
-- `stats.chi2`
-- `stats.f`
-- `stats.binom`
-- `stats.bernoulli`
-- `stats.poisson`
-- `stats.expon`
-- `stats.beta`
-
-并重点掌握：
-
-- `pdf`
-- `pmf`
-- `cdf`
-- `sf`
-- `ppf`
-- `rvs`
-- `mean`
-- `var`
 
 ------
 
